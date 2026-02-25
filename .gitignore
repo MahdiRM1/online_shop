@@ -1,0 +1,6 @@
+.idea/
+venv
+__pycache__/
+shop/__pycache__/
+online_shop/__pycache__/
+.git/
